@@ -1,0 +1,19 @@
+# python-edtech-deadline-export
+
+> Python course deadline reporting with CSV download links and PDF output.
+
+## What this repository proves
+
+User outcome: A small course reporting service that produces a CSV link and matching PDF from typed learner deadlines.
+Use case: edtech-report-export
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.object.presign`
+
+Infrai capabilities used: storage.bucket.create, storage.object.presign, pdf.generate
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_report_export.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
